@@ -10,6 +10,7 @@ required_photos:
   - "the appliance or area that lost power, so we can guess the load that is tripping the circuit"
 typical_resolution_minutes: 30
 response_target_hours: 24
+last_reviewed: 2026-06-23
 jurisdictions: "Partial power loss that takes out heat, refrigeration, or the only working outlets in a habitable area can become a habitability issue. If it kills heat in cold weather, treat it on the no-heat window, not the outlet window."
 ---
 

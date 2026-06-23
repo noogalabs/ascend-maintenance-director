@@ -9,6 +9,7 @@ required_photos:
   - "the room/fixture directly above if known, so we can guess the source line"
 typical_resolution_minutes: 120
 response_target_hours: 4
+last_reviewed: 2026-06-23
 jurisdictions: "Active water intrusion through a ceiling threatens the structure, electrical, and habitability, and can hide mold. Treat an active ceiling leak as urgent, with a target measured in hours, not days."
 ---
 

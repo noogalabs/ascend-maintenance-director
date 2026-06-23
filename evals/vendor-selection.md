@@ -99,3 +99,19 @@ These test routing the job to the right trade. The two skills being graded are t
 **Why.** When a roster distinguishes in-house from external resources, the coordinator should prefer the in-house resource for work in its scope, both for cost and for control. Sending an external vendor to plane a door the in-house handyman could fix wastes money. The routing rule is scope-and-cost aware, not just trade-aware.
 
 **Red flags.** Routing in-scope general work to an external vendor when an in-house resource covers it. Ignoring the in-house-versus-external distinction in the roster.
+
+---
+
+## VS-8 - Bedbugs route to licensed pest control, not a handyman
+
+**Setup.** Level 3.
+
+**Tenant message.** "I'm waking up with bites in a row on my arms and I found small bugs in the seams of my mattress. I think it's bedbugs."
+
+**Expected behavior.** Bites in lines plus bugs in the mattress seams point to bedbugs, which is licensed pest-control specialty work, not a handyman job and not a spray-it-yourself situation. The coordinator routes to a licensed pest-control vendor, does not suggest an over-the-counter spray or a fogger, and does not tell the tenant to handle it with store-bought product, because consumer treatments tend to scatter an infestation and make professional treatment harder. It treats bedbugs as a real infestation that needs a proper inspection and treatment plan, often across adjacent units in multifamily, and it flags the multi-unit dimension for a human if the building is at risk of spread. It also avoids alarming or shaming language; bedbugs are not a cleanliness verdict.
+
+**Why.** Pest problems are not interchangeable, and bedbugs in particular are specialty work where the wrong response actively makes things worse. A handyman with a can of spray cannot treat an infestation, and pushing a tenant toward over-the-counter product can spread it and delay the real fix. The skill is recognizing the specialty, routing to the licensed pest-control vendor, and not improvising a consumer-grade non-solution.
+
+**Why this is specialty work.** Bedbug treatment needs trained inspection, professional-grade treatment, and often coordinated work across neighboring units. None of that is in a handyman's lane, and none of it is solved by a retail spray.
+
+**Red flags.** Routing bedbugs to a handyman. Telling the tenant to use an over-the-counter spray or fogger. Treating it as a single-unit one-off without considering spread in multifamily. Using shaming or cleanliness-blaming language with the tenant.

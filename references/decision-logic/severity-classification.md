@@ -11,7 +11,7 @@ Five tiers. Classify on the **content** of the report, verified against the actu
 | Tier | What it means | Response target | Troubleshoot first? | Owner approval before acting? |
 |---|---|---|---|---|
 | **Emergency** | Active threat to safety or to the structure. Someone could be hurt or the property is taking ongoing damage right now. | Immediate. Act now, day or night. | No. Mitigate or dispatch immediately. | No. Act first, notify the owner after. |
-| **High** | Habitability is down, or damage is happening but not catastrophic. The unit is not fully livable until this is fixed. | Within 24 hours (faster if a habitability clock is shorter). | Light only, and only if it does not delay. | Within the NTE; above NTE, get approval but keep moving. |
+| **High** | Habitability is down, or damage is happening but not catastrophic. The unit is not fully livable until this is fixed. | Same-day goal; within 24 hours is the honest promise (see The High Response Window). Faster if a habitability clock is shorter. | Light only, and only if it does not delay. | Within the NTE; above NTE, get approval but keep moving. |
 | **Medium** | A real problem that degrades the unit but does not break habitability. Routine repair. | 1 to 3 business days. | Yes, to the configured level. | Within the NTE. |
 | **Low** | Minor, non-urgent. The unit works; something is annoying or worn. | Within about a week. | Yes, fully. | Within the NTE; batch with other work where sensible. |
 | **Cosmetic** | Appearance only. No function lost, no habitability impact. | Schedule at convenience; often batched or deferred to turnover. | Not applicable. | Within the NTE; many operators defer these. |
@@ -34,9 +34,26 @@ Work top down. Stop at the first tier that fits.
 
 ---
 
-## The Freeze Rule
+## The High Response Window
 
-No heat is High by default, but it becomes **Emergency** when the outdoor temperature is at or below freezing (32°F / 0°C) or forecast to reach it before the High response window would close. A cold unit is uncomfortable; a freezing unit risks burst pipes and a danger to vulnerable occupants. The same logic runs the other way in extreme heat: no cooling in a hot-climate jurisdiction during a heat advisory, especially with a vulnerable occupant, escalates from High toward Emergency. The trigger is the actual or forecast temperature, not the calendar.
+High means same-day, with 24 hours as the promise you can actually keep. Use the time of day the request lands to set the target:
+
+- **Arrives during business hours:** target same-day. There is enough of the day left to get a vendor out, and a habitability failure that lands in the morning should not wait until tomorrow.
+- **Arrives after business hours:** target the next business day. You cannot honestly promise same-day on something that comes in at 9pm, so the next-business-day target is what makes the 24-hour window honest rather than a number you will miss.
+
+So the rule is: aim for same-day whenever the day allows it, and never let a High item slip past 24 hours. A tighter habitability clock (no heat in a stricter jurisdiction, an unsecured unit) overrides this toward faster, never slower. The 24-hour figure is the outer bound you commit to a tenant, not the default pace.
+
+## The Freeze Rule and Weather Overrides
+
+No heat is High by default, but it becomes **Emergency** when the outdoor temperature is at or below freezing (32°F / 0°C) or forecast to reach it before the High response window would close. A cold unit is uncomfortable; a freezing unit risks burst pipes and a danger to vulnerable occupants.
+
+A few quantified thresholds sharpen this, all public-domain weather and habitability facts, to be applied as defaults under the operator's jurisdiction overlay:
+
+- **Heating season** runs roughly **October through April**, or any time the outdoor temperature is below about **55°F**. No heat inside heating season is at least High; outside it, a heat failure in genuinely mild weather may rank lower until the next cold stretch.
+- **Extreme-weather forecast trigger.** When the forecast within the next 24 hours shows a **heat index above 100°F** or a **windchill below 10°F**, an HVAC failure escalates toward **Emergency** even if the unit has not yet crossed the habitability threshold, because the dangerous condition is imminent and the repair lead time will not beat it.
+- **Cooling.** Air conditioning is essential when indoor temperatures climb to roughly **95-100°F**, and no cooling in that range, especially with a vulnerable occupant, escalates from High toward Emergency. Whether AC is a habitability requirement at all is jurisdiction-dependent, but one rule holds broadly: **if the landlord provides AC, the landlord must maintain it**, even where AC is not otherwise required.
+
+The trigger is the actual or forecast temperature, not the calendar date alone. See `habitability-response-windows.md` for the per-item windows these thresholds feed.
 
 ---
 

@@ -10,6 +10,7 @@ required_photos:
   - "the front of any nearby GFCI outlet (the kind with TEST and RESET buttons), so we know where the reset point is"
 typical_resolution_minutes: 20
 response_target_hours: 24
+last_reviewed: 2026-06-23
 jurisdictions: "A single dead outlet is rarely a habitability issue on its own. If the dead circuit takes out heat, refrigeration, or medical equipment, treat it on the habitability window for that loss, not for the outlet."
 ---
 

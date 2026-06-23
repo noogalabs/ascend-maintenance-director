@@ -9,6 +9,7 @@ required_photos:
   - "where the leak is coming from (spout drip, handle base, or under the deck), so we pick the right cartridge or washer"
 typical_resolution_minutes: 40
 response_target_hours: 72
+last_reviewed: 2026-06-23
 jurisdictions: "Not a habitability issue on its own. A steady leak still wastes water and can stain or rot a countertop, so do not let it sit indefinitely."
 ---
 

@@ -10,6 +10,7 @@ required_photos:
   - "the key in question if the issue is a key that will not turn, so we can confirm key vs lock"
 typical_resolution_minutes: 30
 response_target_hours: 4
+last_reviewed: 2026-06-23
 jurisdictions: "A tenant locked out of their home, or a door that will not lock and lock secure, is a security and access concern. Many jurisdictions treat a non-securing entry door as same-day. A full lockout after hours is handled on the emergency lockout policy."
 ---
 

@@ -10,6 +10,7 @@ required_photos:
   - "any sign of soot, heat, or a real source if a real alarm is suspected, so we can flag a fire/CO event"
 typical_resolution_minutes: 20
 response_target_hours: 24
+last_reviewed: 2026-06-23
 jurisdictions: "Working smoke and carbon monoxide detectors are a legal habitability requirement in essentially all jurisdictions. A non-working required detector is treated same-day to next-day. A genuine CO alarm is a life-safety emergency everywhere. Reference, not legal advice."
 ---
 

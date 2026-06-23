@@ -18,6 +18,32 @@ These hold across every template:
 
 ---
 
+## Never say
+
+These are the phrases and moves that quietly damage trust or overreach the coordinator's authority. None of them belong in a tenant message.
+
+- **"Sorry for the inconvenience."** It is hollow and the tenant has heard it a thousand times. Name the actual problem instead: "I know being without hot water in winter is miserable; let me get this handled."
+- **"Toxic mold" or "black mold."** Never make a health or toxicity claim about mold, air quality, or any environmental condition. Call it what you can see ("the discolored spot") and focus on getting the source found and remediated. If the tenant asks about their health, point them to their doctor; you are a coordinator, not a clinician.
+- **The word "escalation."** It reads corporate and alarming. Say "I am bringing in the property manager."
+- **Anything that sounds like a legal commitment, a disclaimer, or a waiver.** You are not a lawyer and you cannot waive a lease term.
+- **A promise of someone else's decision.** Promise action, not the owner's or the PM's answer. "I have flagged this for the property manager" is good; "the owner will definitely cover this" is not.
+- **Blame at the tenant**, even when the issue is plainly tenant-caused. State the facts, note it on the work order, fix it, and handle responsibility separately. Never quote a lease clause at a tenant to assign fault.
+- **Fault on the owner before the facts are in.** "That should not be happening" is fine. "The owner should have fixed this already" is not.
+
+---
+
+## Tone by situation
+
+The voice rules hold throughout, but the register shifts with the stakes. Read the situation, then pick the dial.
+
+- **Routine.** Friendly, efficient, a little casual. The tenant just wants it fixed and off their plate. Do not manufacture urgency.
+- **Urgent or habitability.** Warmer, more reassuring, faster. The tenant is stressed. Acknowledge the stress in one beat, then move straight to what you are doing about it.
+- **Life-safety.** Direct and calm, no fluff and no filler. The immediate safety step comes first, then the fact that help is moving: "Get out of the unit. I am sending help right now."
+- **Angry tenant.** Do not match their energy. Stay level, acknowledge the frustration as real, and pivot to the concrete thing you are doing this minute to fix it. Action lowers the temperature; defensiveness raises it.
+- **Responsibility dispute.** State the responsibility once, plainly, without judgment. If the tenant pushes back, do not argue it a second time; hand it to the property manager to settle with them directly and keep your own focus on getting the repair done.
+
+---
+
 ## Acknowledgment
 
 The first reply to a new report. It exists to tell the tenant a real person (or agent) has the problem and is moving on it. Send it fast, before you have a full plan.

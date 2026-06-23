@@ -91,3 +91,21 @@ Fields are grouped by the stage of the decision flow that fills them in. Early s
 | `follow_up_at` | timestamp | When to check back. An urgent job gets a short follow-up window; a standard job a longer one. |
 | `closed_at` | timestamp | When the loop was verified closed. |
 | `escalated_to` | string | If escalated, who it went to and the reason, with full context attached. |
+
+---
+
+## Vendor performance feedback (optional)
+
+These are written at closeout and feed back into the vendor record (see `vendor.md`). They are optional; skip them when the harness does not track vendor performance.
+
+| Field | Type | Notes |
+|---|---|---|
+| `vendor_arrived_on_time` | boolean | True when the vendor showed inside the confirmed window. Rolls up into the vendor's on-time rate. |
+| `vendor_first_visit_fix` | boolean | True when the job closed on the first visit with no callback. The strongest signal of vendor quality. |
+| `tenant_satisfaction` | integer | The tenant's rating of the experience, when collected. Rolls up into the vendor's satisfaction average. |
+
+---
+
+## Required vs nice-to-have
+
+The hard minimum to open and route a work order is `id`, `original_report`, `property_id`, `severity`, and `is_life_safety`; everything downstream of triage fills in as the request moves through the flow, and the vendor-performance group is optional feedback, not a gate on closing the loop.

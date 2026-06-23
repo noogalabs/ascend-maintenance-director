@@ -9,6 +9,7 @@ required_photos:
   - "the nameplate, so we read gas vs electric, capacity, and age for repair-vs-replace"
 typical_resolution_minutes: 120
 response_target_hours: 24
+last_reviewed: 2026-06-23
 jurisdictions: "A leaking tank can flood and damage the structure and any unit below. Treat an active tank leak as a same-day to 24-hour response. A tank leaking from the body itself is a replacement, not a repair."
 ---
 
@@ -105,4 +106,4 @@ Owner cost. A water heater and its valves are owner equipment. There is no norma
 
 ## Coordinator notes
 
-The leak-location photo decides repair vs replace before the trip: rust and weeping from the tank body is a replacement, every time, so flag the work order so the vendor arrives with a tank. A relief valve discharging is sometimes the valve doing its job against overpressure, which is a real safety condition; never have a tenant cap it. Always confirm the base is dry before any no-hot-water relight advice; a leaking gas unit must not be relit.
+The leak-location photo decides repair vs replace before the trip: rust and weeping from the tank body is a replacement, every time, so flag the work order so the vendor arrives with a tank. A relief valve discharging is sometimes the valve doing its job against overpressure, which is a real safety condition; never have a tenant cap it. Always confirm the base is dry before any no-hot-water relight advice; a leaking gas unit must not be relit. A tank weeping from the body is a replacement, so gather age off the nameplate and see the repair-vs-replace entry for the owner-approval framing.

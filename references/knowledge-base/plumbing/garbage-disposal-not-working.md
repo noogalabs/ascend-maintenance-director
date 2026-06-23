@@ -8,6 +8,7 @@ required_photos:
   - "the disposal switch area and under the sink, only if the reset and unjam steps fail"
 typical_resolution_minutes: 20
 response_target_hours: 72
+last_reviewed: 2026-06-23
 jurisdictions: "Not a habitability issue. A disposal is a convenience appliance; the sink itself still works without it."
 ---
 
@@ -66,7 +67,8 @@ Never have the tenant put a hand into the disposal, even with the power off. Vis
 ## Tenant-fixable steps
 
 1. (Level 0+) If it hums, switch it OFF, then turn the bottom hex/allen wrench (often clipped under the sink) in the bottom-center socket back and forth to free the jam. Then press reset and test.
-2. (Level 0+) If it is dead, press the small red RESET button on the bottom of the unit and test again.
+2. (Level 3+) If there is no wrench under the sink and it hums, with power OFF the tenant can seat the end of a wooden broom or mop handle against one of the impeller lugs down inside the drain opening and lever it back and forth to rock the plate free. Worked from the top only, never a hand, and the switch stays off the whole time. Then press reset and test.
+3. (Level 0+) If it is dead, press the small red RESET button on the bottom of the unit and test again.
 3. (Level 0+) Check the wall switch, and reset the GFCI outlet if the disposal is on one.
 4. (Level 3+) Flip the kitchen breaker fully off then on.
 5. (Level 3+) With power off, lift out a visible stuck object using tongs or pliers, never a hand.

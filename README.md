@@ -31,8 +31,19 @@ It is not a lawyer and not a contractor. It routes serious electrical, gas, and 
 
 The `references/decision-logic/` files are loaded on demand when the agent reaches the relevant decision; you do not need to read them top to bottom.
 
+## Roadmap
+
+A couple of directions under consideration for a later version, neither of which changes the "knowledge, not runtime" design:
+
+- **Per-property memory, a second brain for each unit.** A durable history per property: recurring issues, what has already been tried and by whom, which fixes held, and a vendor history per unit. With it, a third drain clog reads as a known pattern rather than a fresh ticket, and a dispatch can go to the vendor who actually solved it last time. The harness persists the memory; the skill defines what is worth remembering and how to use it.
+- **PM-platform integration plugins.** Thin mapping plugins that translate the skill's abstract work-order fields onto a specific platform, with AppFolio, Buildium, DoorLoop, Propertyware, and RentVine as the first targets. These live at the integration seam (most naturally as MCP servers a harness wires in), so the skill stays pure decision knowledge while an operation gets a clean path from its existing platform into the flow.
+
+See `docs/architecture.md` for the fuller version.
+
 ## License
 
 MIT. See `LICENSE`. Permissive on purpose: build on it, fork it, embed it, no copyleft obligations.
+
+Built clean-room from operational property-management knowledge and public-domain facts about standard troubleshooting and US habitability norms. Run propose-only against a sample of real reports before going live.
 
 Built clean-room from operational property-management knowledge and public-domain facts about standard troubleshooting and US habitability norms.

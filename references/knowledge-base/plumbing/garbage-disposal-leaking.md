@@ -7,6 +7,7 @@ tenant_responsible: false
 required_photos:
   - "under the sink showing the disposal unit and where water is dripping (top flange, side, or bottom)"
   - "the cabinet floor, so we can see how much water has collected and whether the base is wet"
+last_reviewed: 2026-06-23
 jurisdictions: "Not a habitability issue. A leaking disposal can rot the cabinet base and warp the floor, so it should not sit for long."
 typical_resolution_minutes: 60
 response_target_hours: 48

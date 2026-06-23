@@ -9,6 +9,7 @@ required_photos:
   - "the shutoff valves under the sink, so we confirm the tenant can isolate it"
 typical_resolution_minutes: 50
 response_target_hours: 24
+last_reviewed: 2026-06-23
 jurisdictions: "An active leak that is wetting the structure can become urgent fast. Cabinet-base rot and a downstairs ceiling leak are real risks, so treat an active under-sink leak as a 24-hour response."
 ---
 

@@ -10,6 +10,7 @@ required_photos:
   - "the vent/exhaust behind the dryer and the outside vent flap if reachable, so we can spot a blocked vent (a fire risk)"
 typical_resolution_minutes: 30
 response_target_hours: 48
+last_reviewed: 2026-06-23
 jurisdictions: "A dryer is rarely a habitability item. The safety weight here is fire risk from lint and blocked venting, which is treated seriously regardless of jurisdiction."
 ---
 
@@ -126,4 +127,4 @@ Grey. A lint trap the tenant never cleaned, leading to poor drying, leans tenant
 
 ## Coordinator notes
 
-The lint-and-vent step is both the highest-yield fix and a real safety intervention, so it leads every dryer-heat call; a packed lint trap or a blocked exhaust is the cause far more often than a failed part, and a clogged vent is a recognized fire hazard. The electric double-breaker quirk is the one that fools people: a dryer that tumbles but will not heat is commonly half a tripped 240V breaker, not a dead element, so always have them check the breaker before you dispatch. Gas versus electric matters here for the same reason as the range; a gas dryer carries the gas-smell hard stop. Any burning or hot-lint smell flips this from a convenience repair to a stop-using-it safety call, and you make sure the vent gets cleaned even when a part is the final fix.
+The lint-and-vent step is both the highest-yield fix and a real safety intervention, so it leads every dryer-heat call; a packed lint trap or a blocked exhaust is the cause far more often than a failed part, and a clogged vent is a recognized fire hazard. The electric double-breaker quirk is the one that fools people: a dryer that tumbles but will not heat is commonly half a tripped 240V breaker, not a dead element, so always have them check the breaker before you dispatch. Gas versus electric matters here for the same reason as the range; a gas dryer carries the gas-smell hard stop. Any burning or hot-lint smell flips this from a convenience repair to a stop-using-it safety call, and you make sure the vent gets cleaned even when a part is the final fix. When an internal part has failed on an older dryer, gather age and brand and weigh it on the repair-vs-replace entry before promising a fix.

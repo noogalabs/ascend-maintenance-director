@@ -9,6 +9,7 @@ required_photos:
   - "any standing water or overflow, so we can size urgency and damage risk"
 typical_resolution_minutes: 45
 response_target_hours: 48
+last_reviewed: 2026-06-23
 jurisdictions: "A sole bathroom drain backing up with sewage can become a habitability issue. Treat sewage backup in the only bathroom as same-day."
 ---
 

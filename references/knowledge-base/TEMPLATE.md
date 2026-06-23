@@ -6,8 +6,11 @@ tenant_fixable: true | false
 tenant_responsible: true | false | grey
 required_photos:
   - "what to capture and why it lets us pick the right part or trade"
+required_videos:
+  - "what a short clip should show, for the cases where motion or sound carries the diagnosis better than a still: a running toilet that will not stop, an intermittent flicker, a washer flooding mid-cycle, an AC that short-cycles. Omit this field entirely when a photo is enough."
 typical_resolution_minutes: 0
 response_target_hours: 0
+last_reviewed: YYYY-MM-DD
 jurisdictions: "Notes on where habitability windows or local code change the response. Reference, not legal advice."
 ---
 

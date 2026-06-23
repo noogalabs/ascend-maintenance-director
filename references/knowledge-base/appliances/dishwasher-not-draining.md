@@ -10,6 +10,7 @@ required_photos:
   - "under the sink at the disposal/drain hose connection, so we can spot a clog point or a leak"
 typical_resolution_minutes: 30
 response_target_hours: 72
+last_reviewed: 2026-06-23
 jurisdictions: "A dishwasher is rarely a habitability item. Standing water that is leaking onto the floor or cabinet raises the urgency because of water damage, not habitability."
 ---
 

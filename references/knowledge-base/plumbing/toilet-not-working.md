@@ -7,8 +7,11 @@ tenant_responsible: grey
 required_photos:
   - "inside the tank (lid off) if a running/won't-fill issue, so we see the flapper and fill valve"
   - "the bowl if it is clogged/overflowing, to confirm clog vs other"
+required_videos:
+  - "a short clip of a toilet that keeps running or refills on its own, so we can see and hear the flapper and fill-valve behavior a still photo cannot capture"
 typical_resolution_minutes: 40
 response_target_hours: 24
+last_reviewed: 2026-06-23
 jurisdictions: "A non-working sole toilet is a habitability issue. Many jurisdictions expect a working toilet within 24 hours when it is the only one. With a second working toilet in the home, the urgency drops."
 ---
 
@@ -73,6 +76,7 @@ WHAT IS IT DOING?
 3. (Level 0+) Weak/no flush: lift the tank lid, reconnect a dropped chain or handle, check the water level.
 4. (Level 0+) Will not fill: confirm the shutoff valve is fully open.
 5. (Level 3+) Stubborn clog: run a toilet auger. (Level 3+) Running toilet: reseat the flapper.
+6. (Level 3+) Weak or sluggish flush with no clog: the small jet holes under the bowl rim can scale shut with mineral buildup, which starves the flush. The tenant can warm a cup of plain white vinegar, pour it down the overflow tube in the tank so it feeds the rim jets, let it sit, then use a small mirror and a bit of wire to clear each rim hole. A noticeably stronger flush after means it was scale, not a part.
 
 ## When to dispatch
 
@@ -108,4 +112,4 @@ Grey. A clog from wipes, excessive paper, or a dropped object leans tenant-respo
 
 ## Coordinator notes
 
-The four sub-symptoms (clogged, no-flush, running, no-fill) each have a fast tenant check; route on the symptom first. The only-toilet question sets urgency more than the symptom does. A dropped hard object is the one clog you do not keep plunging, because it can need the toilet pulled. Running-toilet flapper kits are cheap; coach the chain-tension check before sending a trip.
+The four sub-symptoms (clogged, no-flush, running, no-fill) each have a fast tenant check; route on the symptom first. The only-toilet question sets urgency more than the symptom does. A dropped hard object is the one clog you do not keep plunging, because it can need the toilet pulled. Running-toilet flapper kits are cheap; coach the chain-tension check before sending a trip. A weak flush with no clog is often scaled-up rim jets, not a failing part; at Level 3+ the vinegar-descale of the rim holes is worth a try before dispatching, especially in hard-water areas.

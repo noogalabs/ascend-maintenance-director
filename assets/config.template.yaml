@@ -7,15 +7,49 @@
 # and cannot be configured away.
 
 # ---------------------------------------------------------------------------
+# Company basics. Who the skill represents to a tenant, and who it hands a
+# problem to when something is above its authority.
+company:
+  name: ""                  # Your company name.
+  phone: ""                 # The contact tenants see when the skill reaches out.
+  email: ""
+  escalation_contact: ""    # Name and fastest channel for above-authority issues.
+  after_hours_contact: ""   # Emergency contact outside business hours. Blank = use escalation_contact.
+
+# ---------------------------------------------------------------------------
 # Spend limits, in US dollars.
 # The most a job may cost before you must get the owner's approval.
 nte:
   standard: 500       # Routine jobs at or below this dispatch without asking.
   emergency: 1500     # In a true emergency, authorize up to this, then notify the owner.
-  # Optional per-owner or per-property overrides, e.g.:
+  # Repair categories that may dispatch without owner approval when within NTE, e.g.:
+  pre_approved_categories: []
+  #   - lockout
+  #   - smoke_detector_replacement
+  # Optional per-owner, per-property, or per-trade overrides, e.g.:
   # overrides:
   #   owner_id_42: { standard: 1000 }
   #   property_id_7: { standard: 250 }
+  #   plumbing:     { standard: 400 }   # Cap a specific trade lower or higher.
+
+# ---------------------------------------------------------------------------
+# Business hours. Drives after-hours determination (lockouts especially).
+business_hours:
+  timezone: "America/New_York"   # e.g. "America/Chicago".
+  start: "08:00"                 # 24-hour local time.
+  end: "18:00"
+  days: [mon, tue, wed, thu, fri]
+
+# ---------------------------------------------------------------------------
+# Lockouts and locks.
+lockout:
+  # Named policy. Pick one:
+  #   after_hours_emergency         - emergency after hours, urgent during hours (most common).
+  #   always_emergency              - any lockout dispatched right away.
+  #   after_hours_if_no_safe_option - dispatch after hours only when the tenant has no safe alternative.
+  policy: after_hours_emergency
+  broken_lock_is_emergency: true    # A lock that won't secure the unit is a security emergency.
+  tenant_billed_service_fee: true   # Whether a lost-key lockout carries a tenant fee.
 
 # ---------------------------------------------------------------------------
 # How hard to troubleshoot before dispatching. 0 = always dispatch,
@@ -28,13 +62,10 @@ troubleshooting:
   reduce_on_elderly_or_disabled: true     # Skip physically demanding checks.
   reduce_on_repeat_within_30_days: true   # Do not re-run prior troubleshooting on a callback.
   stop_when_time_budget_exceeded: true    # Stop and dispatch past the level's time budget.
-
-# ---------------------------------------------------------------------------
-# Lockouts and locks.
-lockout:
-  after_hours_is_emergency: false   # true if you treat any after-hours lockout as urgent.
-  broken_lock_is_emergency: true    # A lock that won't secure the unit is a security emergency.
-  tenant_billed_service_fee: true   # Whether a lost-key lockout carries a tenant fee.
+  # Per-property level overrides, e.g. a luxury building that wants a lighter touch:
+  property_overrides: []
+  #   - property: "123 Main St"
+  #     level: 1
 
 # ---------------------------------------------------------------------------
 # Who pays, by default. Set each to "owner", "tenant", or "grey" (decided by
@@ -51,6 +82,19 @@ tenant_responsibility:
   pest_single_family: tenant
   pest_multifamily: owner
   default: owner                    # The fallback for anything not listed.
+
+# ---------------------------------------------------------------------------
+# CRITICAL - tenant-facing responsibility disclosure.
+# Controls whether the skill ever tells a tenant a repair is their cost.
+#   never                  - the skill NEVER tells a tenant a repair is their fault
+#                            or cost on its own authority. Billing is sorted by a
+#                            human afterward. Recommended, and the shipped default.
+#   notify_before_dispatch - the skill gives a neutral, pre-dispatch heads-up that
+#                            a cost may apply, without assigning blame or an amount.
+# Either way the skill never argues fault and never quotes a dollar figure on its
+# own, and disputes always route to a human. This setting only governs the
+# optional neutral heads-up before the work happens.
+tenant_responsibility_disclosure: never
 
 # ---------------------------------------------------------------------------
 # Tenant-facing tone.
@@ -95,11 +139,12 @@ vendors: []
 # Common gaps to fill: licensed_electrician, roofer, locksmith, pest_control, garage_door.
 
 # ---------------------------------------------------------------------------
-# Escalation contact. Where escalations go. Leave unset to surface them
-# in-band for whoever is monitoring.
+# Escalation contact. Where escalations go. Mirrors company.escalation_contact;
+# set one or the other. Leave unset to surface them in-band for whoever is monitoring.
 escalation_contact: null            # e.g. a name, channel, or address your harness understands.
 
 # ---------------------------------------------------------------------------
 # Go live immediately, or run propose-only first to review the skill's
-# recommendations before it acts.
-go_live_immediately: true
+# recommendations before it acts. Recommended: false, so you can run the
+# evals/ scenarios and review a few real reports before the skill acts.
+go_live_immediately: false

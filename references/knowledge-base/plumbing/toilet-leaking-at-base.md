@@ -9,6 +9,7 @@ required_photos:
   - "the floor around the base, so we judge whether the subfloor is wet or the toilet rocks"
 typical_resolution_minutes: 75
 response_target_hours: 24
+last_reviewed: 2026-06-23
 jurisdictions: "Water at the base from the wax ring means waste water under the floor, which can rot the subfloor and reach a unit below. Treat an active base leak as a 24-hour response. If it is the only toilet, tighten to same-day."
 ---
 
@@ -22,6 +23,7 @@ Water is appearing at the base of the toilet where it meets the floor. The most 
 - The toilet rocks or feels loose when sat on.
 - A sewage smell near the toilet.
 - Note: a drip from the tank or the supply line behind the toilet runs down to the base too, but that is clean water and a different fix.
+- Look-alike: in a humid bathroom a cold tank "sweats," and the condensation runs down the outside of the bowl to the floor. It looks like a base leak but it is not a seal failure.
 
 ## Intake questions
 
@@ -56,9 +58,10 @@ A wax-ring leak is dirty water under the floor on every flush. Do not let the te
 
 ## Tenant-fixable steps
 
-There is no tenant repair for a wax-ring base leak; pulling and resetting a toilet is vendor work. One related step applies if the water turns out to be a clean tank/supply drip:
+There is no tenant repair for a wax-ring base leak; pulling and resetting a toilet is vendor work. Two related steps apply: a quick rule-out of condensation, and isolating a clean tank or supply drip.
 
-1. (Level 0+) If the water is clearly clean and coming from the supply line or tank, close the shutoff valve behind the toilet to stop the drip, then we dispatch for the tank/supply part.
+1. (Level 3+) Rule out condensation before calling it a leak. Have the tenant dry the tank and the floor completely, then feel the outside of the tank: if it is cold and beads up with water again over the next hour with no flush, it is a sweating tank, not a base seal. Sweating clears with the exhaust fan, a lower-humidity setting, or an insulated tank, not a plumber.
+2. (Level 0+) If the water is clearly clean and coming from the supply line or tank, close the shutoff valve behind the toilet to stop the drip, then we dispatch for the tank/supply part.
 
 ## When to dispatch
 
@@ -94,4 +97,4 @@ Owner cost. A wax ring and flange are owner equipment that fail with age. No nor
 
 ## Coordinator notes
 
-The flush-link question is the whole diagnosis: water that grows after a flush plus a sewage smell is the wax ring, and that is dirty water under the floor every flush, so stopping use matters. Clean water running down the back is a tank or supply part, much less urgent and tenant-isolatable with the shutoff. A rocking toilet is the early warning that the seal is about to break, worth a handyman before it becomes a flood.
+The flush-link question is the whole diagnosis: water that grows after a flush plus a sewage smell is the wax ring, and that is dirty water under the floor every flush, so stopping use matters. Clean water running down the back is a tank or supply part, much less urgent and tenant-isolatable with the shutoff. A rocking toilet is the early warning that the seal is about to break, worth a handyman before it becomes a flood. Before any of that, rule out a sweating tank in a humid bathroom: dry it, feel the tank, and if it re-beads cold with no flush you have condensation, not a seal failure, and you save a wasted trip.

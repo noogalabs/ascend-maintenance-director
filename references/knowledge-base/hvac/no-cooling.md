@@ -8,8 +8,11 @@ required_photos:
   - "the thermostat showing the mode and the set vs current temperature"
   - "the air filter, since a clogged filter is a leading cause of weak cooling and a frozen coil"
   - "the indoor coil/lines and the outdoor unit, to check for ice and confirm the outdoor unit runs"
+required_videos:
+  - "a short clip if the AC short-cycles, turning on and off every few minutes, so we can see the timing of the cycling that a still photo cannot show"
 typical_resolution_minutes: 75
 response_target_hours: 24
+last_reviewed: 2026-06-23
 jurisdictions: "Air conditioning is habitability only in some jurisdictions and during extreme heat. Hot-climate states and many cities treat AC as required, often above a temperature trigger near 95 to 100 degrees indoors, or for vulnerable occupants. Start with the jurisdiction-and-heat read, then run tenant checks. Reference, not legal advice."
 ---
 
@@ -111,4 +114,4 @@ Owner cost for the equipment. The filter is the grey edge, same as no-heat: a co
 
 ## Coordinator notes
 
-The jurisdiction-and-heat read sets urgency before any troubleshooting; AC is not habitability everywhere, but in hot climates and extreme heat it is, and a vulnerable occupant always raises it. The frozen-coil thaw is the signature move: it doubles as diagnosis and fix, but a coil that re-ices after a clean filter is low refrigerant and needs a tech, so do not loop the tenant on repeated thaws. The filter is the highest-yield check. Callback check: an AC we recently serviced that is warm again may be the prior fix not holding or low charge.
+The jurisdiction-and-heat read sets urgency before any troubleshooting; AC is not habitability everywhere, but in hot climates and extreme heat it is, and a vulnerable occupant always raises it. The frozen-coil thaw is the signature move: it doubles as diagnosis and fix, but a coil that re-ices after a clean filter is low refrigerant and needs a tech, so do not loop the tenant on repeated thaws. The filter is the highest-yield check. Callback check: an AC we recently serviced that is warm again may be the prior fix not holding or low charge. When the system itself is failing and old (compressor or major component), gather age and pass it to the repair-vs-replace entry before committing to a big repair.

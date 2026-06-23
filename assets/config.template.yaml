@@ -1,0 +1,105 @@
+# Maintenance Coordinator - operator configuration template
+#
+# Copy this file to custom/config.yaml and fill in your operation's values.
+# Anything you leave unset falls back to assets/config.defaults.yaml.
+# Your settings here override the defaults, with one exception: life-safety
+# rules (the gas protocol, the freeze response, electrical hazards) are fixed
+# and cannot be configured away.
+
+# ---------------------------------------------------------------------------
+# Spend limits, in US dollars.
+# The most a job may cost before you must get the owner's approval.
+nte:
+  standard: 500       # Routine jobs at or below this dispatch without asking.
+  emergency: 1500     # In a true emergency, authorize up to this, then notify the owner.
+  # Optional per-owner or per-property overrides, e.g.:
+  # overrides:
+  #   owner_id_42: { standard: 1000 }
+  #   property_id_7: { standard: 250 }
+
+# ---------------------------------------------------------------------------
+# How hard to troubleshoot before dispatching. 0 = always dispatch,
+# 5 = exhaust the diagnostic tree. 3 is balanced and recommended for most
+# portfolios. See SKILL.md for what each level means.
+troubleshooting:
+  default_level: 3
+  # Dynamic overrides reduce depth; they never push above default_level.
+  reduce_on_frustrated_tenant: true       # Drop a level or two for a frustrated tenant.
+  reduce_on_elderly_or_disabled: true     # Skip physically demanding checks.
+  reduce_on_repeat_within_30_days: true   # Do not re-run prior troubleshooting on a callback.
+  stop_when_time_budget_exceeded: true    # Stop and dispatch past the level's time budget.
+
+# ---------------------------------------------------------------------------
+# Lockouts and locks.
+lockout:
+  after_hours_is_emergency: false   # true if you treat any after-hours lockout as urgent.
+  broken_lock_is_emergency: true    # A lock that won't secure the unit is a security emergency.
+  tenant_billed_service_fee: true   # Whether a lost-key lockout carries a tenant fee.
+
+# ---------------------------------------------------------------------------
+# Who pays, by default. Set each to "owner", "tenant", or "grey" (decided by
+# cause, dispatch-and-chargeback). Your written leases are the final word;
+# put the lease default here.
+tenant_responsibility:
+  light_bulbs: tenant
+  smoke_detector_batteries: tenant
+  co_detector_batteries: tenant
+  hvac_filters: owner               # Set to tenant if your lease assigns filter changes.
+  clogs: grey
+  garbage_disposal_jams: grey
+  broken_windows: grey
+  pest_single_family: tenant
+  pest_multifamily: owner
+  default: owner                    # The fallback for anything not listed.
+
+# ---------------------------------------------------------------------------
+# Tenant-facing tone.
+tone:
+  register: plain                   # "plain" for conversational; adjust to your brand.
+  name_trade_to_tenant: false       # false = say "someone," not the trade. Recommended.
+  one_question_at_a_time: true      # Ask one question per message.
+  acknowledge_before_resolve: true  # Send a fast acknowledgment even before you have a fix.
+  # Optional brand identity for outbound messages, e.g.:
+  # signature: "Alex with Example Property Management"
+
+# ---------------------------------------------------------------------------
+# Jurisdiction. Drives the habitability response windows. Leave unset to use
+# the conservative defaults. Set these to get jurisdiction-correct windows.
+jurisdiction:
+  state: null                       # e.g. "TN"
+  city: null                        # e.g. "Chattanooga"
+  ac_is_essential_service: null     # true in hot-climate jurisdictions; null = climate default.
+  # Optional explicit window overrides (hours), e.g.:
+  # windows:
+  #   heat_hours: 24
+  #   hot_water_hours: 48
+
+# ---------------------------------------------------------------------------
+# Vendor roster. List your vendors so the skill can route. With no roster,
+# every dispatch is flagged for your decision. Example entries:
+vendors: []
+  # - name: "In-House Handyman"
+  #   type: in-house
+  #   trades: [handyman, general, plumbing-basic]
+  #   reliability: high
+  # - name: "Example Plumbing"
+  #   type: external
+  #   trades: [plumbing, sewer]
+  #   reliability: high
+  # - name: "Example Appliance Repair"
+  #   type: external
+  #   trades: [appliance_repair]
+  #   requires_owner_decision: true   # Flag every job to the owner before assigning.
+
+# Trades with no vendor: the skill flags these to you rather than improvising.
+# Common gaps to fill: licensed_electrician, roofer, locksmith, pest_control, garage_door.
+
+# ---------------------------------------------------------------------------
+# Escalation contact. Where escalations go. Leave unset to surface them
+# in-band for whoever is monitoring.
+escalation_contact: null            # e.g. a name, channel, or address your harness understands.
+
+# ---------------------------------------------------------------------------
+# Go live immediately, or run propose-only first to review the skill's
+# recommendations before it acts.
+go_live_immediately: true

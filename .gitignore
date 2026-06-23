@@ -2,3 +2,5 @@
 assets/config.yaml
 *.log
 .env
+custom/rules.md
+custom/config.local.*

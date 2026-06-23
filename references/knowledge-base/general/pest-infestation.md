@@ -10,6 +10,7 @@ required_photos:
   - "any structural entry point the tenant noticed, so the vendor can plan exclusion work"
 typical_resolution_minutes: 0
 response_target_hours: 48
+last_reviewed: 2026-06-23
 jurisdictions: "Pest responsibility and habitability vary by jurisdiction and lease. Bed bugs, roaches, and rodents are commonly owner-handled and may be habitability issues; many areas set a treatment window. Stinging-insect nests near an entry, and any infestation affecting a vulnerable tenant, raise the priority. Treat as reference, not legal advice; confirm against local rules and the lease."
 ---
 

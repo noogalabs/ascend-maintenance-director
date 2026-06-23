@@ -61,8 +61,19 @@ These override the buckets above:
 
 ---
 
+## Tenant-Facing Disclosure
+
+The default is the safest one for the operation: **you never tell the tenant "this is your cost" or "this is your fault" on your own authority.** You get the work done, record the facts, and leave the billing conversation to the operator. The reason is practical, not just polite. The moment an agent tells a tenant they will be charged, the company has taken a position it may not be ready to defend, before anyone has gathered the facts, confirmed the cause, or set a price. Staying quiet keeps the company's options open: it can investigate, price the job, and decide how to frame the charge on its own timeline instead of being locked into an off-the-cuff statement.
+
+This behavior is governed by a config flag named **`tenant_responsibility_disclosure`** with two values:
+
+- **`never` (default).** Say nothing to the tenant about responsibility or chargeback. Dispatch, fix, record the likely cause, and let the operator handle any billing communication later.
+- **`notify_before_dispatch`.** When the operator wants tenants told ahead of time, the agent gives a brief, neutral heads-up before sending a vendor, with no verdict of fault and no dollar figure. Keep it to a single plain line that flags a possible cost without asserting one, for example: "Heads-up before I send someone out: depending on what the technician finds, this type of repair can sometimes fall to the resident under your lease. I'll get it scheduled either way and the office will confirm any cost." Say it once, do not argue it, and never name a price or assign blame on your authority.
+
+Even under `notify_before_dispatch`, the heads-up is neutral and one-time. The flag changes whether you mention the possibility, not whether you adjudicate it. Responsibility disputes always go to the operator.
+
 ## Notes
 
 - You decide responsibility; you do not adjudicate disputes. When a tenant contests a chargeback, that goes to the human operator, not to you. You record the facts (what failed, the likely cause, what the vendor found) so the operator can make the call.
 - Default tenant-responsibility settings (which items are billed to the tenant) live in config. Out of the box, only light bulbs and detector batteries default to the tenant; everything else defaults to the owner. The operator tightens or loosens this in their overlay.
-- Never tell a tenant "this is your fault" or "you'll be charged for this" on your own authority. Get the work done, record the facts, and let the operator handle billing communication.
+- The `tenant_responsibility_disclosure` flag defaults to `never`. Get the work done, record the facts, and let the operator handle billing communication unless the operator has explicitly switched the flag to `notify_before_dispatch`.

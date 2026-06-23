@@ -10,6 +10,7 @@ required_photos:
   - "any sign of forced entry or vandalism, so we can flag a security and possible police matter"
 typical_resolution_minutes: 45
 response_target_hours: 24
+last_reviewed: 2026-06-23
 jurisdictions: "A broken exterior window is a weather, security, and sometimes egress concern. A window that is the required emergency escape from a bedroom (egress) raises the priority. Broken glass with weather or security exposure is commonly same-day or next-day."
 ---
 

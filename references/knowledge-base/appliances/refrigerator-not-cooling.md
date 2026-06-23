@@ -10,6 +10,7 @@ required_photos:
   - "the door gasket if the tenant suspects it is not sealing, so we can confirm a torn or loose seal"
 typical_resolution_minutes: 30
 response_target_hours: 24
+last_reviewed: 2026-06-23
 jurisdictions: "A non-cooling fridge risks food loss but is not usually a statutory habitability item unless the lease or a medical need makes refrigeration essential. Treat same-day when there is a medical or infant-formula need."
 ---
 
@@ -136,4 +137,4 @@ Owner cost. The refrigerator is owner-provided equipment in nearly all of our un
 
 ## Coordinator notes
 
-The fridge-warm-but-freezer-cold pattern is a specific tell: it points to an evaporator fan or defrost issue moving cold air, not a dead compressor, and it helps the tech arrive with the right parts, so always ask which compartment is affected. Lead every one of these with food mitigation; tenants panic about spoilage and a calm "save your food first" buys trust and time. The coil-dust step at Level 3 genuinely fixes a fair number of "not cooling" calls, especially in dusty or pet homes. Because appliance repair is an owner-decision item, never promise a repair on the call; gather age and brand and pass it up for the repair-versus-replace decision.
+The fridge-warm-but-freezer-cold pattern is a specific tell: it points to an evaporator fan or defrost issue moving cold air, not a dead compressor, and it helps the tech arrive with the right parts, so always ask which compartment is affected. Lead every one of these with food mitigation; tenants panic about spoilage and a calm "save your food first" buys trust and time. The coil-dust step at Level 3 genuinely fixes a fair number of "not cooling" calls, especially in dusty or pet homes. Because appliance repair is an owner-decision item, never promise a repair on the call; gather age and brand and pass it up for the repair-versus-replace decision. For the age math, the lifespan table, and the 50-percent test, see the repair-vs-replace entry.

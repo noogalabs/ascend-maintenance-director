@@ -10,6 +10,7 @@ required_photos:
   - "the bulb area if accessible, so we can confirm bulb type and whether it is a tenant-replaceable bulb"
 typical_resolution_minutes: 20
 response_target_hours: 48
+last_reviewed: 2026-06-23
 jurisdictions: "A single non-working light is rarely habitability-related. If the only light source in a bathroom or a windowless room is out, treat it with more urgency than a decorative fixture."
 ---
 

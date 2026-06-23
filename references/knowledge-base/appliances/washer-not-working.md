@@ -8,8 +8,11 @@ required_photos:
   - "the washer control panel, so we can read any error code and confirm the unit type (top vs front load)"
   - "behind or under the washer at the drain hose and standpipe if reachable, so we can spot a drain clog or kink"
   - "any water on the floor around the unit, so we can size a leak and water-damage risk"
+required_videos:
+  - "a short clip of the washer flooding or overflowing mid-cycle, so we can see where the water comes from and when it happens, which a still photo cannot capture"
 typical_resolution_minutes: 35
 response_target_hours: 72
+last_reviewed: 2026-06-23
 jurisdictions: "A washer is rarely a habitability item. A washer overflow or a hose leak is treated on the water-damage angle, not habitability."
 ---
 
@@ -130,4 +133,4 @@ Grey. An unbalanced load, a coin or sock jamming the pump, or a shared drain clo
 
 ## Coordinator notes
 
-The supply-valve shutoff is the single most damage-preventing instruction in this entry; a leaking or overflowing washer can ruin a floor and a downstairs ceiling fast, so lead with it on any leak report. The unbalanced-load redistribution genuinely fixes a large share of "will not spin or drain" calls, especially with comforters and towels, so always try it before a dispatch. The lid-switch latch is the quiet cause of "completely dead" top-loaders. The shared-drain question prevents misdiagnosis: if the laundry sink backs up too, you have a drain clog, not a broken washer. Confirm whose appliance it is, because a tenant-owned washer changes who pays and who repairs.
+The supply-valve shutoff is the single most damage-preventing instruction in this entry; a leaking or overflowing washer can ruin a floor and a downstairs ceiling fast, so lead with it on any leak report. The unbalanced-load redistribution genuinely fixes a large share of "will not spin or drain" calls, especially with comforters and towels, so always try it before a dispatch. The lid-switch latch is the quiet cause of "completely dead" top-loaders. The shared-drain question prevents misdiagnosis: if the laundry sink backs up too, you have a drain clog, not a broken washer. Confirm whose appliance it is, because a tenant-owned washer changes who pays and who repairs. For an owner-supplied washer with a major failure, gather age and brand and weigh it on the repair-vs-replace entry before promising a fix.

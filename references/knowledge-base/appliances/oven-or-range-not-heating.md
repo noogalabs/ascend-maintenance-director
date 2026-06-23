@@ -10,6 +10,7 @@ required_photos:
   - "the cord and outlet area or the gas connection area, so we can spot a power or supply problem (no touching)"
 typical_resolution_minutes: 30
 response_target_hours: 48
+last_reviewed: 2026-06-23
 jurisdictions: "A non-working oven is usually not a habitability emergency if a working cooktop or other cooking means remains. A complete loss of all cooking ability can rise toward habitability under some leases; treat a total cooking loss with more urgency."
 ---
 

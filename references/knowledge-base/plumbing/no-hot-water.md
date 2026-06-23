@@ -9,6 +9,7 @@ required_photos:
   - "the unit overall and the area around its base, to confirm it is dry (a wet base routes to water-heater-leaking)"
 typical_resolution_minutes: 75
 response_target_hours: 24
+last_reviewed: 2026-06-23
 jurisdictions: "Hot water is a habitability service in most jurisdictions. Many states require restoration within 24 hours; some within 48. Treat total loss of hot water as a 24-hour target and tighten it for vulnerable occupants."
 ---
 
@@ -112,4 +113,4 @@ Owner cost. Water heaters and their controls are owner equipment. No tenant-resp
 
 ## Coordinator notes
 
-Read the nameplate first; the whole troubleshooting path forks on gas vs electric vs tankless, and guessing wastes the trip. Always rule out a wet base before suggesting a gas relight, because relighting a leaking gas heater is dangerous and reroutes to water-heater-leaking anyway. The vulnerable-occupant question sets whether this is a standard 24-hour or an expedite. For tankless, the error code is the single most useful thing to capture before dispatch.
+Read the nameplate first; the whole troubleshooting path forks on gas vs electric vs tankless, and guessing wastes the trip. Always rule out a wet base before suggesting a gas relight, because relighting a leaking gas heater is dangerous and reroutes to water-heater-leaking anyway. The vulnerable-occupant question sets whether this is a standard 24-hour or an expedite. For tankless, the error code is the single most useful thing to capture before dispatch. When the heater is old and the failure is the tank or a major part, gather age off the nameplate and weigh it on the repair-vs-replace entry before promising a fix.

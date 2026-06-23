@@ -6,10 +6,37 @@
 # values there. The custom overlay wins over these defaults, except for
 # life-safety rules, which cannot be configured away.
 
+# Who the skill represents and who it hands a problem to. Empty by default;
+# the operator supplies these in their overlay or during onboarding.
+company:
+  name: null
+  phone: null                # Shown to tenants as the contact.
+  email: null
+  escalation_contact: null   # Where above-authority issues go (name + channel).
+  after_hours_contact: null  # Emergency contact outside business hours; null = use escalation_contact.
+
 # Not-to-exceed spend limits, in US dollars.
 nte:
   standard: 500          # Max a routine job may cost without owner approval.
   emergency: 1500        # Max an emergency dispatch may cost before notifying the owner.
+  pre_approved_categories: []   # Repair types that dispatch without owner approval when within NTE.
+
+# Business hours. Used to decide after-hours posture (e.g. lockout handling).
+business_hours:
+  timezone: America/New_York
+  start: "08:00"         # 24-hour local time.
+  end: "18:00"
+  days: [mon, tue, wed, thu, fri]
+
+# Lockout handling.
+lockout:
+  # Named policy. One of:
+  #   after_hours_emergency       - emergency after hours, urgent during business hours (default).
+  #   always_emergency            - any lockout is dispatched right away.
+  #   after_hours_if_no_safe_option - dispatch after hours only when the tenant has no safe alternative.
+  policy: after_hours_emergency
+  broken_lock_is_emergency: true    # A lock that fails to secure the unit is always an emergency.
+  tenant_billed_service_fee: true   # Lost-key lockouts commonly carry a tenant service fee.
 
 # Troubleshooting aggressiveness, 0 (dispatch-only) through 5 (maximum).
 # 3 is the balanced default. See SKILL.md for the full scale.
@@ -19,12 +46,7 @@ troubleshooting:
   reduce_on_elderly_or_disabled: true
   reduce_on_repeat_within_30_days: true
   stop_when_time_budget_exceeded: true
-
-# Lockout handling.
-lockout:
-  after_hours_is_emergency: false   # A simple lost-key lockout is not a life-safety emergency.
-  broken_lock_is_emergency: true    # A lock that fails to secure the unit is.
-  tenant_billed_service_fee: true   # Lost-key lockouts commonly carry a tenant service fee.
+  property_overrides: []        # Per-property level overrides, e.g. a luxury building at level 1.
 
 # Who pays, by default. Out of the box only bulbs and detector batteries
 # default to the tenant; everything else defaults to the owner.
@@ -39,6 +61,20 @@ tenant_responsibility:
   pest_single_family: tenant
   pest_multifamily: owner
   default: owner
+
+# CRITICAL - tenant-facing responsibility disclosure. David-locked decision.
+# Controls whether the skill ever tells a tenant a repair is their cost.
+#   never                  - (default) the skill NEVER tells a tenant a repair is
+#                            their fault or cost on its own authority. A wrong or
+#                            premature charge call inflames the situation; billing
+#                            gets sorted by a human afterward. This is the locked
+#                            default and the recommended setting.
+#   notify_before_dispatch - the skill gives a neutral, pre-dispatch heads-up that
+#                            a cost may apply, without assigning blame or quoting
+#                            an amount. Disputes still route to a human.
+# Either way the skill never argues fault and never quotes a dollar figure on its
+# own. This setting only governs the optional neutral heads-up.
+tenant_responsibility_disclosure: never
 
 # Tenant-facing tone.
 tone:
@@ -59,7 +95,7 @@ jurisdiction:
 vendors: []
 
 # Escalation contact. Unset by default; with no contact, escalations are
-# surfaced in-band for the operator to pick up.
+# surfaced in-band for the operator to pick up. (Mirrors company.escalation_contact.)
 escalation_contact: null
 
 # Go live immediately on adoption, or run in a propose-only mode first.

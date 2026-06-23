@@ -10,6 +10,7 @@ required_photos:
   - "the furnace/air handler and any pilot or status light, if reachable and safe"
 typical_resolution_minutes: 75
 response_target_hours: 24
+last_reviewed: 2026-06-23
 jurisdictions: "Heat is a habitability service across nearly all of the US. Many states require restoration within 24 hours; some within 48. When indoor temperature is at or below freezing, or near it with a vulnerable occupant, treat it as an emergency and expedite regardless of the standard window."
 ---
 
@@ -104,4 +105,4 @@ Owner cost for the equipment. The filter is the one grey edge: a no-heat caused 
 
 ## Coordinator notes
 
-The habitability read comes before any troubleshooting; do not make a tenant in a freezing home run a filter check while you decide urgency, run them in parallel and expedite. The filter is the single highest-yield tenant check and a real fix. Most furnaces today are electronic-ignition with no relightable pilot, so do not push a relight that does not apply; when in doubt, dispatch. Callback check: if we serviced this furnace recently, a fresh no-heat may be the prior fix not holding.
+The habitability read comes before any troubleshooting; do not make a tenant in a freezing home run a filter check while you decide urgency, run them in parallel and expedite. The filter is the single highest-yield tenant check and a real fix. Most furnaces today are electronic-ignition with no relightable pilot, so do not push a relight that does not apply; when in doubt, dispatch. Callback check: if we serviced this furnace recently, a fresh no-heat may be the prior fix not holding. When the furnace itself has failed and is old, gather age and pass it to the repair-vs-replace entry before committing to a major repair.

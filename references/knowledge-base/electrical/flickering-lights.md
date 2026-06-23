@@ -8,8 +8,11 @@ required_photos:
   - "the flickering fixture, so we can confirm bulb type and whether it is one light or many"
   - "the breaker panel with the door open, so we can read the layout if the flicker is whole-home"
   - "any browning, scorching, or warmth at a switch, fixture, or the panel, so we catch an arcing fault before it spreads"
+required_videos:
+  - "a short clip of an intermittent flicker as it happens, so we can see the pattern, one fixture or many, steady dimming or random, that a still photo cannot show"
 typical_resolution_minutes: 30
 response_target_hours: 24
+last_reviewed: 2026-06-23
 jurisdictions: "Flickering is usually not a habitability item by itself, but whole-home flicker or dimming tied to a loose connection is a fire risk and is treated with urgency regardless of jurisdiction."
 ---
 
